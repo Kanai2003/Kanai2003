@@ -14,8 +14,6 @@
 
 Software engineer (SDE I) at [Datachecks](https://datachecks.io), building **the AI agents and backend services of an AI data migration platform**. Main author of the schema **Mapping agent**; built the **complexity-scoring engine**, the core of **URN object tracking** and the team's **CI/CD**. Before that, a year of full-stack and GenAI work at Buzzli.
 
-**Open to** SDE I/II, AI engineer and backend (Python) roles, full-time or contract, and a few freelance builds. [How to work with me →](https://kanai2003.github.io/hire)
-
 ## Results
 
 | Result | Context |
