@@ -1,7 +1,7 @@
 <a href="https://kanai2003.github.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-    <img src="assets/banner-light.svg" alt="Kanailal Manna, AI Full-Stack Engineer, SDE I at Datachecks" width="100%" />
+    <img src="assets/banner-light.svg" alt="Kanailal Manna, Software Engineer building AI agents, SDE I at Datachecks" width="100%" />
   </picture>
 </a>
 
@@ -12,30 +12,31 @@
   <a href="mailto:kanailalmanna2003@gmail.com"><img src="https://img.shields.io/badge/Email-kanailalmanna2003%40gmail.com-0f9a53?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-I build AI products end to end: **the agent, the API behind it and the interface people use**. Two years shipping production software at AI startups, promoted at both. Today I build AI agents for data migration at [Datachecks](https://datachecks.io).
+Software engineer (SDE I) at [Datachecks](https://datachecks.io), building **the AI agents and backend services of an AI data migration platform**. Main author of the schema **Mapping agent**; built the **complexity-scoring engine**, the core of **URN object tracking** and the team's **CI/CD**. Before that, a year of full-stack and GenAI work at Buzzli.
 
-**Open to** AI engineer, full-stack and backend (Python) roles, full-time or contract, and a few freelance builds. [How to work with me →](https://kanai2003.github.io/hire)
+**Open to** SDE I/II, AI engineer and backend (Python) roles, full-time or contract, and a few freelance builds. [How to work with me →](https://kanai2003.github.io/hire)
 
 ## Results
 
 | Result | Context |
 | :-- | :-- |
 | **1 hour → 3 minutes** | release time after I built the Datachecks CI/CD pipeline |
-| **2 for 2** | promoted at both companies, each within a year of joining |
+| **Main author** | of the Datachecks schema Mapping agent (LangGraph, FastAPI) |
 | **~1,425 req/s** | sustained by my BitTrail URL shortener at 1,000 concurrent connections |
-| **150+ PRs** | authored and merged on the Buzzli platform |
+| **68 → 92** | Lighthouse SEO score after I rebuilt the Buzzli UI |
 
 ## What I work on
 
-**Datachecks** · SDE I · Apr 2025 – present
-- **AI agent features end to end** with LangChain, LangGraph and FastAPI, including **Custom Guardrails** and **Memory**
-- **Per-agent, per-session token tracking**, and an **AI agent that generates data migration reports**
-- **CI/CD with GitHub Actions and Docker**, and the move of deployment infrastructure from **Azure to Railway**
-- Backend and frontend product features across Next.js and FastAPI · [case study](https://kanai2003.github.io/projects/datachecks)
+**Datachecks** · SDE I · Apr 2025 – present (joined as intern, converted Oct 2025)
+- **Main author of the schema Mapping agent**: matches source tables and columns to targets, proposes type conversions and transformation rules with confidence scores
+- **Deterministic complexity-scoring engine** for migration assessments, with versioned rule packs and a determinism test harness
+- **Correctness fixes end to end**: a scoring regression traced to a silently drifted rule pack (now caught by a drift check), and a race between concurrent rescans
+- **Core of URN**, the ID that tracks every database object from discovery to reconciliation; **Discovery agent and lineage** extended to BigQuery
+- **Guardrails, Memory and per-session token tracking**; **CI/CD** cut releases from **1 hour to 3 minutes** · [case study](https://kanai2003.github.io/projects/datachecks)
 
-**Buzzli** · SDE intern · Mar 2024 – Mar 2025
-- Full-stack LinkedIn AI copilot on **Next.js, Node.js/Express and Azure Cosmos DB**
-- **News-to-post AI agent**, a **Python scraper for 25,000+ records**, SEO raised **68 → 92** · [case study](https://kanai2003.github.io/projects/buzzli)
+**Buzzli** · Full Stack GenAI Engineer (Software Engineer until Feb 2025) · Mar 2024 – Mar 2025
+- **News-to-post AI agent** on **Next.js, Node.js/Express and Azure Cosmos DB**
+- **Python scraper collecting 25,000+ rows per day**, SEO raised **68 → 92** · [case study](https://kanai2003.github.io/projects/buzzli)
 
 ## Featured projects
 
@@ -44,18 +45,18 @@ I build AI products end to end: **the agent, the API behind it and the interface
 | [**BitTrail**](https://kanai2003.github.io/projects/bittrail) | URL shortener with async analytics, load-tested to ~1,425 req/s · [code](https://github.com/Kanai2003/path-to-sde2/tree/main/projects/url_shortener) | FastAPI, PostgreSQL, Redis Streams, Docker |
 | [**Lynx API**](https://kanai2003.github.io/projects/lynx-api) | Local-first API client that chains requests into visual workflows · [demo](https://youtu.be/N6RANaIyynI) | Next.js, TypeScript, React Flow |
 | [**codebase-tracker**](https://github.com/Kanai2003/codebase-tracker) | CLI on npm that maps component and function usage across a codebase | Node.js, AST parsing |
-| [**unicode-transformer**](https://github.com/Kanai2003/unicode-transformer) | npm package for styled Unicode text, and back again | TypeScript |
+| [**unicode-transformer**](https://github.com/Kanai2003/unicode-transformer) | npm package that converts text to and from 20+ Unicode styles, and detects them | TypeScript |
 
-Also: cross-platform build fixes in [neutralino.js](https://github.com/neutralinojs/neutralino.js) and Hacktoberfest contributions. I'm learning backend depth and system design in public in [path-to-sde2](https://github.com/Kanai2003/path-to-sde2).
+Also: 5 merged PRs to [dcs-core](https://github.com/datachecks/dcs-core), Datachecks' open-source data quality engine, and a merged [neutralino.js fix](https://github.com/neutralinojs/neutralino.js/pull/101). I'm learning backend depth and system design in public in [path-to-sde2](https://github.com/Kanai2003/path-to-sde2).
 
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,fastapi,ts,js,nodejs,express,nextjs,react,tailwind,postgres,redis,mongodb,docker,githubactions,azure,aws,gcp,linux,git&perline=10" alt="Python, FastAPI, TypeScript, JavaScript, Node.js, Express, Next.js, React, Tailwind CSS, PostgreSQL, Redis, MongoDB, Docker, GitHub Actions, Azure, AWS, GCP, Linux, Git" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,ts,js,nodejs,express,nextjs,react,tailwind,postgres,redis,mongodb,docker,githubactions,azure,linux,git&perline=9" alt="Python, FastAPI, TypeScript, JavaScript, Node.js, Express, Next.js, React, Tailwind CSS, PostgreSQL, Redis, MongoDB, Docker, GitHub Actions, Azure, Linux, Git" />
 </p>
 
-**AI:** LangChain · LangGraph · AI agents · guardrails and memory · token tracking · OpenAI · Gemini<br />
-**Learning now:** RAG pipelines · LLM evaluation · microservices · Kubernetes
+**AI:** LangGraph · LangChain · AI agents · guardrails and memory · token tracking · OpenAI · Gemini<br />
+**Backend:** Celery · SQLAlchemy · Alembic · Pytest
 
 ## Trophies
 
